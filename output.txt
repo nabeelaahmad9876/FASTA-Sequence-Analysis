@@ -1,0 +1,32 @@
+FASTA SEQUENCE ANALYSIS
+========================
+
+Sequence: Sequence_1
+Length: 20 bp
+GC content: 55.00%
+Base composition:
+  A: 5
+  T: 4
+  G: 6
+  C: 5
+  Other/ambiguous: 0
+
+Sequence: Sequence_2
+Length: 12 bp
+GC content: 50.00%
+Base composition:
+  A: 3
+  T: 3
+  G: 3
+  C: 3
+  Other/ambiguous: 0
+
+Sequence: Sequence_3
+Length: 12 bp
+GC content: 50.00%
+Base composition:
+  A: 3
+  T: 3
+  G: 3
+  C: 3
+  Other/ambiguous: 0
